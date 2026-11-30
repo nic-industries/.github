@@ -1,8 +1,7 @@
 name: ✨ Feature Request
-title: "[FEATURE]: <title>"
+title: "✨ "
 description: Suggest an idea for this project.
 type: "Feature"
-labels: "needs-story-points"
 projects: "nic-industries/8"
 body:
   - type: input
