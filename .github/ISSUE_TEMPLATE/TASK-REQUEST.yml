@@ -1,8 +1,7 @@
-name: ✅ Task
-title: "[TASK] <title>"
+name: ☑️ Task
+title: "☑️ "
 description: A specific, actionable work item.
 type: "Task"
-labels: "needs-story-points"
 projects: "nic-industries/8"
 body:
   - type: input
