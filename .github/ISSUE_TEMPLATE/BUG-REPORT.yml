@@ -1,8 +1,7 @@
 name: 🐞 Bug Report
 description: File a bug/issue
-title: "[BUG] <title>"
+title: "🐞 "
 type: "Bug"
-labels: "needs-story-points"
 projects: "nic-industries/8"
 body:
 - type: input
